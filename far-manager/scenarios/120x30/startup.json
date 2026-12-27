@@ -20,12 +20,12 @@
     { "key": "Ctrl+T" },
     { "wait_ms": 500 },
     { "snapshot": "06-tree-Ctrl-T-opening" },
-    { "wait_ms": 30000 },
+    { "wait_ms": 120000 },
     { "snapshot": "07-tree-Ctrl-T-opened" },
     { "key": "Ctrl+F2" },
     { "wait_ms": 500 },
     { "key": "Alt+F10" },
-    { "wait_ms": 30000 },
+    { "wait_ms": 60000 },
     { "snapshot": "08-tree-Alt-F10-opened" },
     { "wait_ms": 500 }
   ]
