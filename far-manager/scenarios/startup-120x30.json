@@ -1,0 +1,9 @@
+{
+  "columns": 120,
+  "rows": 30,
+  "ignore_lines": [30],
+  "steps": [
+    { "wait_ms": 3000 },
+    { "snapshot": "startup" }
+  ]
+}
