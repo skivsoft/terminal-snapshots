@@ -1,6 +1,4 @@
 {
-  "columns": 48,
-  "rows": 9,
   "steps": [
     { "wait_ms": 3000 },
     { "snapshot": "startup" }

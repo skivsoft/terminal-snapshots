@@ -1,0 +1,17 @@
+{
+  "ignore_lines": [30],
+  "steps": [
+    { "wait_ms": 3000 },
+    { "snapshot": "startup" },
+    { "key": "Alt+F1" },
+    { "wait_ms": 500 },
+    { "snapshot": "left-drive-menu" },
+    { "key": "Esc" },
+    { "wait_ms": 500 },
+    { "key": "Alt+F2" },
+    { "wait_ms": 500 },
+    { "snapshot": "right-drive-menu" },
+    { "key": "Esc" },
+    { "wait_ms": 500 }
+  ]
+}
